@@ -1,0 +1,394 @@
+{
+  "angluin": {
+    "title": "Learning regular sets from queries and counterexamples",
+    "authors": [
+      "Dana Angluin"
+    ],
+    "date": [
+      1987,
+      11
+    ],
+    "doi": "10.1016/0890-5401(87)90052-6",
+    "url": "https://doi.org/10.1016/0890-5401(87)90052-6",
+    "venue": "Information and Computation"
+  },
+  "antnet": {
+    "title": "AntNet: Distributed Stigmergetic Control for Communications Networks",
+    "authors": [
+      "G. Di Caro",
+      "M. Dorigo"
+    ],
+    "date": [
+      1998,
+      12,
+      1
+    ],
+    "doi": "10.1613/jair.530",
+    "url": "https://doi.org/10.1613/jair.530",
+    "venue": "Journal of Artificial Intelligence Research"
+  },
+  "cedar": {
+    "title": "CEDAR: Automata as Verifiable Interfaces for Language-Guided Embodied Action",
+    "authors": [
+      "Lekai Chen",
+      "Alvaro Velasquez",
+      "Ashutosh Trivedi"
+    ],
+    "date": [
+      2026,
+      10
+    ],
+    "url": "https://aclanthology.org/2026.findings-emnlp.652/",
+    "doi": "10.18653/2026.findings-emnlp.652",
+    "venue": "Findings of EMNLP"
+  },
+  "compcert": {
+    "title": "Formal verification of a realistic compiler",
+    "authors": [
+      "Xavier Leroy"
+    ],
+    "date": [
+      2009,
+      7
+    ],
+    "doi": "10.1145/1538788.1538814",
+    "url": "https://doi.org/10.1145/1538788.1538814",
+    "venue": "Communications of the ACM"
+  },
+  "crutchfield": {
+    "title": "Inferring statistical complexity",
+    "authors": [
+      "James P. Crutchfield",
+      "Karl Young"
+    ],
+    "date": [
+      1989,
+      7,
+      10
+    ],
+    "doi": "10.1103/physrevlett.63.105",
+    "url": "https://doi.org/10.1103/physrevlett.63.105",
+    "venue": "Physical Review Letters"
+  },
+  "dator": {
+    "title": "Self-Organized Neural Network Inference in Dynamic Edge Networks",
+    "authors": [
+      "Manuel Schrauth",
+      "Moritz Thome",
+      "Torsten Ohlenforst",
+      "Felix Kreyß"
+    ],
+    "date": [
+      2025,
+      11,
+      28
+    ],
+    "doi": "10.3390/app152312615",
+    "url": "https://doi.org/10.3390/app152312615",
+    "venue": "Applied Sciences"
+  },
+  "dreamcoder": {
+    "title": "DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning",
+    "authors": [
+      "Kevin Ellis",
+      "Catherine Wong",
+      "Maxwell Nye",
+      "Mathias Sablé-Meyer",
+      "Lucas Morales",
+      "Luke Hewitt",
+      "Luc Cary",
+      "Armando Solar-Lezama",
+      "Joshua B. Tenenbaum"
+    ],
+    "date": [
+      2021,
+      6,
+      18
+    ],
+    "doi": "10.1145/3453483.3454080",
+    "url": "https://doi.org/10.1145/3453483.3454080",
+    "venue": "PLDI"
+  },
+  "edge": {
+    "title": "Energy-Efficient Offloading for Mobile Edge Computing in 5G Heterogeneous Networks",
+    "authors": [
+      "Ke Zhang",
+      "Yuming Mao",
+      "Supeng Leng",
+      "Quanxin Zhao",
+      "Longjiang Li",
+      "Xin Peng",
+      "Li Pan",
+      "Sabita Maharjan",
+      "Yan Zhang"
+    ],
+    "date": [
+      2016
+    ],
+    "doi": "10.1109/access.2016.2597169",
+    "url": "https://doi.org/10.1109/access.2016.2597169",
+    "venue": "IEEE Access"
+  },
+  "egg": {
+    "title": "egg: Fast and extensible equality saturation",
+    "authors": [
+      "Max Willsey",
+      "Chandrakana Nandi",
+      "Yisu Remy Wang",
+      "Oliver Flatt",
+      "Zachary Tatlock",
+      "Pavel Panchekha"
+    ],
+    "date": [
+      2021,
+      1,
+      4
+    ],
+    "doi": "10.1145/3434304",
+    "url": "https://doi.org/10.1145/3434304",
+    "venue": "Proceedings of the ACM on Programming Languages (POPL)"
+  },
+  "eqsat": {
+    "title": "Equality Saturation: A New Approach to Optimization",
+    "authors": [
+      "Ross Tate",
+      "Michael Stepp",
+      "Zachary Tatlock",
+      "Sorin Lerner"
+    ],
+    "date": [
+      2009,
+      1,
+      21
+    ],
+    "doi": "10.1145/1480881.1480915",
+    "url": "https://doi.org/10.1145/1480881.1480915",
+    "venue": "POPL"
+  },
+  "fable": {
+    "title": "FABLE: federated adaptive belief learning for cloud-edge semantic caching",
+    "authors": [
+      "Yiming Zhang",
+      "Donglei Tao",
+      "Yunbi Wu",
+      "Shigui Li",
+      "Yi Ru"
+    ],
+    "date": [
+      2026,
+      10,
+      24
+    ],
+    "doi": "10.1186/s13638-026-02690-x",
+    "url": "https://doi.org/10.1186/s13638-026-02690-x",
+    "venue": "EURASIP Journal on Wireless Communications and Networking"
+  },
+  "hasp": {
+    "title": "Harnessing LLM Agents with Skill Programs",
+    "authors": [
+      "Hongjun Liu",
+      "Yifei Ming",
+      "Shafiq Joty",
+      "Chen Zhao"
+    ],
+    "date": [
+      2026,
+      10
+    ],
+    "url": "https://aclanthology.org/2026.emnlp-main.2086/",
+    "doi": "10.18653/2026.emnlp-main.2086",
+    "venue": "EMNLP"
+  },
+  "loihi": {
+    "title": "Loihi: A Neuromorphic Manycore Processor with On-Chip Learning",
+    "authors": [
+      "Mike Davies",
+      "Narayan Srinivasa",
+      "Tsung-Han Lin",
+      "Gautham Chinya",
+      "Yongqiang Cao",
+      "Sri Harsha Choday",
+      "Georgios Dimou",
+      "Prasad Joshi",
+      "Nabil Imam",
+      "Shweta Jain",
+      "Yuyun Liao",
+      "Chit-Kwan Lin",
+      "Andrew Lines",
+      "Ruokun Liu",
+      "Deepak Mathaikutty",
+      "Steven McCoy",
+      "Arnab Paul",
+      "Jonathan Tse",
+      "Guruguhanathan Venkataramanan",
+      "Yi-Hsin Weng",
+      "Andreas Wild",
+      "Yoonseok Yang",
+      "Hong Wang"
+    ],
+    "date": [
+      2018,
+      1
+    ],
+    "doi": "10.1109/mm.2018.112130359",
+    "url": "https://doi.org/10.1109/mm.2018.112130359",
+    "venue": "IEEE Micro"
+  },
+  "necula": {
+    "title": "Proof-Carrying Code",
+    "authors": [
+      "George C. Necula"
+    ],
+    "date": [
+      1997,
+      1
+    ],
+    "url": "https://doi.org/10.1145/263699.263712",
+    "doi": "10.1145/263699.263712",
+    "venue": "POPL"
+  },
+  "partial": {
+    "title": "Partial Evaluation and Automatic Program Generation",
+    "authors": [
+      "Neil D. Jones",
+      "Carsten K. Gomard",
+      "Peter Sestoft"
+    ],
+    "date": [
+      1993
+    ],
+    "url": "https://raspi.itu.dk/people/sestoft/pebook/pebook.html",
+    "venue": "Prentice Hall"
+  },
+  "skillcompiler": {
+    "title": "Compile Away Uncertainty: Self-Evolving Agent Skills via Programmatic Compilation",
+    "authors": [
+      "Chengyu Yang",
+      "Yunxiang Zheng",
+      "Zongzheng Li",
+      "Jiamei Li",
+      "Boxun Lan",
+      "Xiaoyu Liu",
+      "Xiaoyu Zhang",
+      "Xiaohong Chen",
+      "Ming Hu"
+    ],
+    "date": [
+      2026,
+      10,
+      29
+    ],
+    "url": "https://arxiv.org/abs/2610.39508",
+    "doi": "10.48550/arXiv.2610.39508",
+    "venue": "arXiv preprint"
+  },
+  "spawn": {
+    "title": "Spawn: A Distributed Computational Economy",
+    "authors": [
+      "Carl A. Waldspurger",
+      "Tad Hogg",
+      "Bernardo A. Huberman",
+      "Jeffrey O. Kephart",
+      "W. Scott Stornetta"
+    ],
+    "date": [
+      1992,
+      2
+    ],
+    "url": "https://www.waldspurger.org/carl/papers/spawn-ieee-tse-feb92.pdf",
+    "doi": "10.1109/32.121753",
+    "venue": "IEEE Transactions on Software Engineering"
+  },
+  "stabilisation": {
+    "title": "Engineering Resilient Collective Adaptive Systems by Self-Stabilisation",
+    "authors": [
+      "Mirko Viroli",
+      "Giorgio Audrito",
+      "Jacob Beal",
+      "Ferruccio Damiani",
+      "Danilo Pianini"
+    ],
+    "date": [
+      2018,
+      3
+    ],
+    "url": "https://doi.org/10.1145/3177774",
+    "doi": "10.1145/3177774",
+    "venue": "ACM Transactions on Modeling and Computer Simulation"
+  },
+  "stoke": {
+    "title": "Stochastic Superoptimization",
+    "authors": [
+      "Eric Schkufza",
+      "Rahul Sharma",
+      "Alex Aiken"
+    ],
+    "date": [
+      2013,
+      3
+    ],
+    "url": "https://theory.stanford.edu/~aiken/publications/papers/asplos13.pdf",
+    "doi": "10.1145/2451116.2451150",
+    "venue": "ASPLOS"
+  },
+  "sygus": {
+    "title": "Syntax-Guided Synthesis",
+    "authors": [
+      "Rajeev Alur",
+      "Rastislav Bodik",
+      "Garvit Juniwal",
+      "Milo M. K. Martin",
+      "Mukund Raghothaman",
+      "Sanjit A. Seshia",
+      "Rishabh Singh",
+      "Armando Solar-Lezama",
+      "Emina Torlak",
+      "Abhishek Udupa"
+    ],
+    "date": [
+      2013,
+      10
+    ],
+    "url": "https://www.cis.upenn.edu/~alur/SyGuS13.pdf",
+    "doi": "10.1109/FMCAD.2013.6679385",
+    "venue": "FMCAD"
+  },
+  "learnlib": {
+    "title": "LearnLib",
+    "authors": [
+      "LearnLib contributors"
+    ],
+    "date": [],
+    "url": "https://github.com/LearnLib/learnlib",
+    "venue": "Software repository"
+  },
+  "aalpy": {
+    "title": "AALpy",
+    "authors": [
+      "DES Lab contributors"
+    ],
+    "date": [],
+    "url": "https://github.com/DES-Lab/AALpy",
+    "venue": "Software repository"
+  },
+  "oci": {
+    "title": "Image specification descriptor",
+    "authors": [
+      "Open Container Initiative"
+    ],
+    "date": [],
+    "url": "https://github.com/opencontainers/image-spec/blob/main/descriptor.md",
+    "venue": "Specification"
+  },
+  "wasm": {
+    "title": "WebAssembly Core Specification 1.0",
+    "authors": [
+      "WebAssembly Community Group"
+    ],
+    "date": [
+      2019
+    ],
+    "url": "https://www.w3.org/standards/history/wasm-core-1/",
+    "venue": "World Wide Web Consortium"
+  }
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific SOIS research release."
+title: "When Reusable Computational Abstractions Do Not Pay Off: An Experimental Study of Self-Organizing Intelligence Substrates"
+type: software
+version: v1.0.0-research
+authors:
+  - family-names: Lupardus
+    given-names: Ryan
+    affiliation: Vajraya Labs
+    website: https://vajraya.com
+license: MIT
+keywords:
+  - program synthesis
+  - computational abstraction
+  - library learning
+  - compositional transfer
+  - formal verification
+  - proof-carrying code
+  - distributed computing
+  - resource-aware placement
+  - lifecycle-cost analysis
+  - negative results
+  - reproducibility

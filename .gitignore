@@ -1,0 +1,8 @@
+/.venv/
+/__pycache__/
+__pycache__/
+*.pyc
+/evidence/
+/evidence-*/
+/exp*-evidence/
+/paper/.manuscript.render.pdf

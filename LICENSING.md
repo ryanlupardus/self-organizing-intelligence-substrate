@@ -1,0 +1,7 @@
+# License scope for SOIS v1.0.0-research
+
+[MIT](LICENSE) applies to original SOIS software in the designated release source tree, including Python source, tests, scripts and their software configuration (`.gitattributes`, `.gitignore`, `requirements-figures.txt`). It also applies to the original Python source preserved as `exp005-evidence/held-out-001/source-measurement.py.snapshot` in the designated evidence archive.
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) applies to the designated original SOIS research documentation, manuscript, citation and release metadata, figures and research data. Cite Ryan Lupardus, the SOIS research title and the version. The evidence license applies to research-data content in the versioned evidence ZIP identified by [its SHA-256 receipt](data/evidence-release.json), including experimental representations retained as evidence. The embedded DejaVu font material and its notice retain their [original terms](third_party/DejaVu-LICENSE.txt). Third-party works cited by the research and independently obtained dependencies retain their own terms.
+
+These grants cover only designated SOIS public research materials for which the licensor has authority. All rights in private upstream materials and other proprietary technology remain reserved. The grants confer no rights in any private system, implementation, contract, interface, data, or unpublished evidence. The private deployment study and its aggregate are outside the release.

@@ -1,0 +1,768 @@
+[
+  {
+    "id": "001",
+    "comparison": "Library versus scratch on held-out compositions",
+    "unit": "oracle queries",
+    "source": "evidence/experiment-001/summary.json",
+    "sha256": "b0c9fcdc3c27cc0d5bd40e7a18a806087bdab6ad3d33fcb1536af8f832708095",
+    "selector": "trials/*/discovery; filter cascade and xor; sum membership and equivalence by arm",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "scratch": {
+        "tasks": 20,
+        "queries": 3596
+      },
+      "library": {
+        "tasks": 20,
+        "queries": 87
+      }
+    }
+  },
+  {
+    "id": "002",
+    "comparison": "Correlated founder outage",
+    "unit": "counts",
+    "source": "exp002-evidence/held-out-001/summary.json",
+    "sha256": "49800de700d0042679cdd351ab4247930a3bc8b531689f865775890cf5d9fab9",
+    "selector": "runs; correlated profile; sum 16 seeds per policy",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "peer-feedback": {
+        "outage_served": 792,
+        "outage_jobs": 1664,
+        "rare_outage_served": 2,
+        "rare_outage_jobs": 88,
+        "ending_durable_loss": 19
+      },
+      "resilient": {
+        "outage_served": 666,
+        "outage_jobs": 1664,
+        "rare_outage_served": 53,
+        "rare_outage_jobs": 88,
+        "ending_durable_loss": 0
+      },
+      "pinned-local": {
+        "outage_served": 762,
+        "outage_jobs": 1664,
+        "rare_outage_served": 38,
+        "rare_outage_jobs": 88,
+        "ending_durable_loss": 0
+      }
+    }
+  },
+  {
+    "id": "002b",
+    "comparison": "Essential custody slots in the retained drift example",
+    "unit": "capabilities",
+    "source": "exp002-evidence/held-out-001/seed-127/drift-resilient.json.gz",
+    "sha256": "823c60a3c8e54dd397768bb69ccb2544f3bcc4c5aaae70c3faa1682609879269",
+    "selector": "events/0/slots unique capability digests; metrics/ending_durable_loss",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "initial": 4,
+      "ending_loss": 0
+    }
+  },
+  {
+    "id": "002c",
+    "comparison": "Durable capability losses in the dual-disk destruction counterexample",
+    "unit": "capabilities",
+    "source": "exp002-evidence/held-out-001/summary.json",
+    "sha256": "49800de700d0042679cdd351ab4247930a3bc8b531689f865775890cf5d9fab9",
+    "selector": "fault_cases/both-disks-destroyed/ending_durable_loss",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": 1
+  },
+  {
+    "id": "003",
+    "comparison": "Pinned cache minus mobile adaptive, mixed demand and independent faults",
+    "unit": "modeled cost units",
+    "source": "exp003-evidence/held-out-002/summary.json",
+    "sha256": "4a2836db46714d9de3d53a4234d440f254409fadf12a4553f16a601c64231e54",
+    "selector": "paired_seed_effects/mixed/independent/pinned-cache-minus-mobile-adaptive/modeled_cost",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "bootstrap_95": [
+        -49.410157499999904,
+        -24.383112499999992
+      ],
+      "mean": -36.39302333333328,
+      "n_seeds": 12
+    }
+  },
+  {
+    "id": "004",
+    "comparison": "Adaptation main effect for abrupt reversal",
+    "unit": "modeled cost units per success",
+    "source": "exp004-evidence/held-out-001/summary.json",
+    "sha256": "d995aa4a2231c2d4d8238c462c17a7c175c73d1c9ae0868c53316d9c1bb79b6a",
+    "selector": "paired/reversal/cost_per_success/adaptation",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "bootstrap_95": [
+        -0.11648570695015353,
+        -0.0945684598191042
+      ],
+      "mean": -0.10525062151859153,
+      "n_seeds": 10
+    }
+  },
+  {
+    "id": "005a",
+    "comparison": "Continuous or selective adaptation relative to fixed",
+    "unit": "paired conditions",
+    "source": "exp005-evidence/held-out-001/summary.json",
+    "sha256": "f4810f0b2ef21de0d684c2e06c6c6e3488a011db315a1742868787ceac4e4894",
+    "selector": "cells/*/*/paired_elapsed_delta_ns/bootstrap_95",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "adaptive": {
+        "favors_fixed": 25,
+        "favors_adaptation": 0,
+        "total": 45
+      },
+      "selective": {
+        "favors_fixed": 15,
+        "favors_adaptation": 0,
+        "total": 45
+      }
+    }
+  },
+  {
+    "id": "005b",
+    "comparison": "Continuous adaptation versus fixed, idle cached reversal at dwell 512",
+    "unit": "ns per request",
+    "source": "exp005-evidence/held-out-001/summary.json",
+    "sha256": "f4810f0b2ef21de0d684c2e06c6c6e3488a011db315a1742868787ceac4e4894",
+    "selector": "cells/idle/reuse/512/adaptive/paired_elapsed_delta_ns",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "bootstrap_95": [
+        143.52213541666666,
+        350.7161458333333
+      ],
+      "mean": 253.37999131944446,
+      "n_seeds": 9
+    }
+  },
+  {
+    "id": "005c",
+    "comparison": "Continuous adaptation versus fixed, idle cached reversal at dwell 512",
+    "unit": "percent modeled credits",
+    "source": "exp005-evidence/held-out-001/summary.json",
+    "sha256": "f4810f0b2ef21de0d684c2e06c6c6e3488a011db315a1742868787ceac4e4894",
+    "selector": "cells/idle/reuse/512/adaptive/legacy_delta_pct",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "bootstrap_95": [
+        -16.41920714398194,
+        -15.992910032528252
+      ],
+      "mean": -16.18915949805676,
+      "n_seeds": 9
+    }
+  },
+  {
+    "id": "006a",
+    "comparison": "Dense idle packed/deflate versus raw reference",
+    "unit": "bytes and ns",
+    "source": "exp006-evidence/held-out-001/summary.json",
+    "sha256": "f54d3ff6eba0d8370ae04b2c8c6a75b97148328a1d5d26f5427e3894bd212630",
+    "selector": "representations/dense/idle",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "reference/identity/raw": {
+        "wire_bytes": 8042.5,
+        "actual_median": 6463.839285714285,
+        "activate_ns": 1005050.0,
+        "percent": {
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "n_seeds": 8
+        }
+      },
+      "packed/identity/deflate": {
+        "wire_bytes": 1636.5,
+        "actual_median": 8420.535714285714,
+        "activate_ns": 262200.0,
+        "percent": {
+          "bootstrap_95": [
+            25.20790495255225,
+            63.22636115302504
+          ],
+          "mean": 43.619345160620234,
+          "n_seeds": 8
+        }
+      }
+    }
+  },
+  {
+    "id": "006b",
+    "comparison": "Retained versus fresh cumulative acquisition",
+    "unit": "candidate evaluations",
+    "source": "exp006-evidence/held-out-001/summary.json",
+    "sha256": "f54d3ff6eba0d8370ae04b2c8c6a75b97148328a1d5d26f5427e3894bd212630",
+    "selector": "cumulative/evaluations",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "actual_median": 20.0,
+      "control_median": 32.0,
+      "delta": {
+        "bootstrap_95": [
+          -12,
+          -12
+        ],
+        "mean": -12,
+        "n_seeds": 8
+      },
+      "percent": {
+        "bootstrap_95": [
+          -37.5,
+          -37.5
+        ],
+        "mean": -37.5,
+        "n_seeds": 8
+      }
+    }
+  },
+  {
+    "id": "006c",
+    "comparison": "Retained versus fresh cumulative acquisition",
+    "unit": "nanoseconds",
+    "source": "exp006-evidence/held-out-001/summary.json",
+    "sha256": "f54d3ff6eba0d8370ae04b2c8c6a75b97148328a1d5d26f5427e3894bd212630",
+    "selector": "cumulative/search_wall_ns",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "actual_median": 90721000.0,
+      "control_median": 149087950.0,
+      "delta": {
+        "bootstrap_95": [
+          -88615725,
+          -41797925
+        ],
+        "mean": -60919812.5,
+        "n_seeds": 8
+      },
+      "percent": {
+        "bootstrap_95": [
+          -46.04286631746455,
+          -29.70711734338078
+        ],
+        "mean": -37.49968584734933,
+        "n_seeds": 8
+      }
+    }
+  },
+  {
+    "id": "007a",
+    "comparison": "Relay smallest retained representation versus strongest conventional wire size",
+    "unit": "bytes",
+    "source": "exp007-evidence/held-out-001/summary.json",
+    "sha256": "a8a71db0d7432ea10bd5dfc3e5d9cddf1e25fba6f0337a353618077616f07e85",
+    "selector": "transfer/relay/wire",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "actual_median": 206.5,
+      "control_median": 1028.5,
+      "delta": {
+        "bootstrap_95": [
+          -822.625,
+          -558.75
+        ],
+        "mean": -733.5,
+        "n_seeds": 8
+      },
+      "percent": {
+        "bootstrap_95": [
+          -79.93674451766948,
+          -54.42109623194093
+        ],
+        "mean": -71.37961364087413,
+        "n_seeds": 8
+      }
+    }
+  },
+  {
+    "id": "007b",
+    "comparison": "Retained components, compact objective, against fresh search",
+    "unit": "evaluations",
+    "source": "exp007-evidence/held-out-001/summary.json",
+    "sha256": "a8a71db0d7432ea10bd5dfc3e5d9cddf1e25fba6f0337a353618077616f07e85",
+    "selector": "learning/joint-components/compact/distinct_evaluations",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "actual_median": 18528.5,
+      "control_median": 19748.0,
+      "delta": {
+        "bootstrap_95": [
+          -2704.25,
+          763.25
+        ],
+        "mean": -998.875,
+        "n_seeds": 8
+      },
+      "percent": {
+        "bootstrap_95": [
+          -13.69379177638242,
+          3.8419851200577124
+        ],
+        "mean": -5.096261791021891,
+        "n_seeds": 8
+      }
+    }
+  },
+  {
+    "id": "007c",
+    "comparison": "Retained components, compact objective, against fresh search",
+    "unit": "nanoseconds",
+    "source": "exp007-evidence/held-out-001/summary.json",
+    "sha256": "a8a71db0d7432ea10bd5dfc3e5d9cddf1e25fba6f0337a353618077616f07e85",
+    "selector": "learning/joint-components/compact/total_ns",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "actual_median": 432405450.0,
+      "control_median": 263010200.0,
+      "delta": {
+        "bootstrap_95": [
+          25699937.5,
+          214150162.5
+        ],
+        "mean": 136115937.5,
+        "n_seeds": 8
+      },
+      "percent": {
+        "bootstrap_95": [
+          26.334835582692275,
+          84.32702401616098
+        ],
+        "mean": 58.39381399910741,
+        "n_seeds": 8
+      }
+    }
+  },
+  {
+    "id": "008",
+    "comparison": "Forecast versus conventional on mandatory destination",
+    "unit": "paired percent",
+    "source": "exp008-evidence/held-out-002/summary.json",
+    "sha256": "c399a478f309be9e4e2ddf8a139c09350e176466656497efffc2fbef667e5d78",
+    "selector": "thin/horizons/{12,36,72}/forecast/never/percent",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "12": {
+        "bootstrap_95": [
+          -8.486535491918445,
+          -3.3603365498444875
+        ],
+        "mean": -5.725949341701613,
+        "n_seeds": 8
+      },
+      "36": {
+        "bootstrap_95": [
+          -3.9811920292354155,
+          -1.8176997835331208
+        ],
+        "mean": -2.906076611320671,
+        "n_seeds": 8
+      },
+      "72": {
+        "bootstrap_95": [
+          -1.372940518397102,
+          0.029946189633696385
+        ],
+        "mean": -0.6961819501239406,
+        "n_seeds": 8
+      }
+    }
+  },
+  {
+    "id": "009",
+    "comparison": "Forecast versus conventional at 144 episodes",
+    "unit": "paired percent",
+    "source": "exp009-evidence/held-out-001/summary.json",
+    "sha256": "b80309dbfaaab8ac541f0fb488264c4a57cca6fab324fafa5e56fa59566dbbcc",
+    "selector": "{rpc,bulk,shift}/horizons/144/forecast/conventional/percent",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "rpc": {
+        "bootstrap_95": [
+          0.11490683355678266,
+          0.2404247291390401
+        ],
+        "mean": 0.1756596140344513,
+        "n_seeds": 6
+      },
+      "bulk": {
+        "bootstrap_95": [
+          0.01631571846612741,
+          0.022812453296894297
+        ],
+        "mean": 0.019443439389288386,
+        "n_seeds": 6
+      },
+      "shift": {
+        "bootstrap_95": [
+          0.03124400488433432,
+          0.04814064025542667
+        ],
+        "mean": 0.03971727508463493,
+        "n_seeds": 6
+      }
+    }
+  },
+  {
+    "id": "010",
+    "comparison": "Combined retention against complete and conventional, 120 episodes",
+    "unit": "paired lifecycle estimates",
+    "source": "exp010-evidence/held-out-001/summary.json",
+    "sha256": "e8f42c178d0ed58d8209d8235a39d1c2cb6e304e67027bd1852f65bd1f67b689",
+    "selector": "prefixes/120/effects/combined/{complete,conventional}",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "complete": {
+        "all_ns": {
+          "actual_median": 1854745718.0,
+          "control_median": 1908758330.5,
+          "delta": {
+            "bootstrap_95": [
+              -74481837.5,
+              -13807225
+            ],
+            "mean": -36168050,
+            "n_seeds": 8
+          },
+          "percent": {
+            "bootstrap_95": [
+              -3.786111473761686,
+              -0.7592164968130268
+            ],
+            "mean": -1.8879318802266871,
+            "n_seeds": 8
+          }
+        },
+        "proposals": {
+          "actual_median": 728.0,
+          "control_median": 1456.0,
+          "delta": {
+            "bootstrap_95": [
+              -765.5,
+              -576.75
+            ],
+            "mean": -674.125,
+            "n_seeds": 8
+          },
+          "percent": {
+            "bootstrap_95": [
+              -49.96739421142183,
+              -44.240618162039674
+            ],
+            "mean": -47.153969003622365,
+            "n_seeds": 8
+          }
+        }
+      },
+      "conventional": {
+        "all_ns": {
+          "actual_median": 1854745718.0,
+          "control_median": 1435842547.5,
+          "delta": {
+            "bootstrap_95": [
+              335839908.875,
+              441291094
+            ],
+            "mean": 390462641.25,
+            "n_seeds": 8
+          },
+          "percent": {
+            "bootstrap_95": [
+              23.146408664266108,
+              32.0979946287683
+            ],
+            "mean": 27.63350115511251,
+            "n_seeds": 8
+          }
+        },
+        "proposals": {
+          "actual_median": 728.0,
+          "control_median": 0.0,
+          "delta": {
+            "bootstrap_95": [
+              682.125,
+              815.125
+            ],
+            "mean": 745.375,
+            "n_seeds": 8
+          },
+          "percent": null
+        }
+      }
+    }
+  },
+  {
+    "id": "011a",
+    "comparison": "Unsketched behavior comparison",
+    "unit": "first solves",
+    "source": "exp011-evidence/held-out-001/discovery-summary.json",
+    "sha256": "9a7feb11a7947b0417b21f5e7ee4a8ae0251b3db9f30d29aaf6070bab0dcf709",
+    "selector": "first/behavior/details",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "combined": {
+        "cases": 344,
+        "solved": 272
+      },
+      "complete": {
+        "cases": 344,
+        "solved": 208
+      },
+      "fresh": {
+        "cases": 344,
+        "solved": 208
+      },
+      "structural": {
+        "cases": 344,
+        "solved": 272
+      }
+    }
+  },
+  {
+    "id": "011b",
+    "comparison": "Factor versus exhaustive source proof on identical linked artifacts",
+    "unit": "nanoseconds",
+    "source": "exp011-evidence/held-out-001/physical-summary.json",
+    "sha256": "32774aa923d45f73101ab4a8f8c5b1db5cc72a851294c6f281b4812742bb8a69",
+    "selector": "all/source_proof_effect",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "actual_median": 106316.66666666666,
+      "control_median": 9881750.0,
+      "delta": {
+        "bootstrap_95": [
+          -10255134.375,
+          -9202962.5
+        ],
+        "mean": -9732283.333333334,
+        "n_seeds": 8
+      },
+      "percent": {
+        "bootstrap_95": [
+          -98.96936640559882,
+          -98.87592458071975
+        ],
+        "mean": -98.91980281301755,
+        "n_seeds": 8
+      }
+    }
+  },
+  {
+    "id": "011c",
+    "comparison": "Factor versus exhaustive total source acquisition",
+    "unit": "nanoseconds",
+    "source": "exp011-evidence/held-out-001/manifest.json",
+    "sha256": "56ff094cf8f44a90a96c730d6a8f03310de2abd7ed6ee9d3586ef41d0e8b8eb2",
+    "selector": "physical-*.json.gz; sum seven measured source phases then compute paired seed effect",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "delta": {
+        "mean": -9757009.375,
+        "bootstrap_95": [
+          -10290914.583333334,
+          -9219859.375
+        ],
+        "n_seeds": 8
+      },
+      "percent": {
+        "mean": -94.2006854353549,
+        "bootstrap_95": [
+          -94.50611659739793,
+          -93.94638513555054
+        ],
+        "n_seeds": 8
+      },
+      "actual_median": 594929.1666666667,
+      "control_median": 10429820.833333334
+    }
+  },
+  {
+    "id": "012a",
+    "comparison": "Experiment 012 first encounters",
+    "unit": "first solves",
+    "source": "evidence-012/held-out-002/discovery-summary.json",
+    "sha256": "4d4aac3222979b87cc85ca758bf4617be2f2e7d6a60101547f087cec99fc1ec6",
+    "selector": "first",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "blind": {
+        "cases": 120,
+        "solved": 48
+      },
+      "combined": {
+        "cases": 120,
+        "solved": 55
+      },
+      "complete": {
+        "cases": 120,
+        "solved": 48
+      },
+      "conventional": {
+        "cases": 120,
+        "solved": 120
+      },
+      "monolithic": {
+        "cases": 120,
+        "solved": 8
+      },
+      "structural": {
+        "cases": 120,
+        "solved": 55
+      },
+      "supplied": {
+        "cases": 120,
+        "solved": 112
+      }
+    }
+  },
+  {
+    "id": "012b",
+    "comparison": "Structural versus complete, ordinary 120 episode local lifecycle",
+    "unit": "paired percent",
+    "source": "evidence-012/held-out-002/lifecycle.json.gz",
+    "sha256": "902269e65371e65b22f45c9d9b67286f4849ff6ea80fb2778573f573f91bb5c3",
+    "selector": "1x-local/prefixes/120/effects/structural/complete/percent",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "bootstrap_95": [
+        4.096421826104431,
+        31.180919595225173
+      ],
+      "mean": 18.799307311190024,
+      "n_seeds": 8
+    }
+  },
+  {
+    "id": "012c",
+    "comparison": "Structural versus conventional, ordinary 120 episode modeled-link lifecycle",
+    "unit": "paired percent",
+    "source": "evidence-012/held-out-002/lifecycle.json.gz",
+    "sha256": "902269e65371e65b22f45c9d9b67286f4849ff6ea80fb2778573f573f91bb5c3",
+    "selector": "1x-modeled-link/prefixes/120/effects/structural/conventional/percent",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "bootstrap_95": [
+        47.741445536823484,
+        61.99141127758206
+      ],
+      "mean": 54.21223408619157,
+      "n_seeds": 8
+    }
+  },
+  {
+    "id": "R1",
+    "comparison": "Frozen replication, first encounters",
+    "unit": "first solves",
+    "source": "evidence-replication/paired-001/discovery.json",
+    "sha256": "3beab820ddeafb1a0d8f703601ff117795bbd3bdf2732954b9fb08b9d7a5f195",
+    "selector": "first",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "blind": {
+        "cases": 168,
+        "solved": 63
+      },
+      "combined": {
+        "cases": 168,
+        "solved": 66
+      },
+      "complete": {
+        "cases": 168,
+        "solved": 63
+      },
+      "conventional": {
+        "cases": 168,
+        "solved": 168
+      },
+      "monolithic": {
+        "cases": 168,
+        "solved": 40
+      },
+      "structural": {
+        "cases": 168,
+        "solved": 66
+      },
+      "supplied": {
+        "cases": 168,
+        "solved": 168
+      }
+    }
+  },
+  {
+    "id": "R2",
+    "comparison": "Historical components alone, coverage from adding the frozen library",
+    "unit": "additional first solves",
+    "source": "evidence-replication/paired-001/discovery.json",
+    "sha256": "3beab820ddeafb1a0d8f703601ff117795bbd3bdf2732954b9fb08b9d7a5f195",
+    "selector": "ablations/* variant=add_only_historical",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "pairs": 168,
+      "additional": 0,
+      "lost": 0,
+      "changed": 0
+    }
+  },
+  {
+    "id": "R5",
+    "comparison": "Replication first-encounter coverage, structural versus complete under contract resampling",
+    "unit": "percentage points",
+    "source": "evidence-replication/paired-001/discovery.json",
+    "sha256": "3beab820ddeafb1a0d8f703601ff117795bbd3bdf2732954b9fb08b9d7a5f195",
+    "selector": "effects/structural/complete/contract_resample_percentage_points",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "bootstrap_95": [
+        0.0,
+        5.357142857142857
+      ],
+      "mean": 1.7857142857142858,
+      "n_seeds": 21
+    }
+  },
+  {
+    "id": "R3",
+    "comparison": "Structural versus complete, ordinary 120 episode local lifecycle",
+    "unit": "paired percent",
+    "source": "evidence-replication/paired-001/lifecycle.json.gz",
+    "sha256": "6fa04625aedad12a09a619ba108d4af13055695365e12c33dd47e33dff2468f7",
+    "selector": "1x-local/prefixes/120/effects/structural/complete/percent",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "bootstrap_95": [
+        32.88048673914735,
+        49.9449845299174
+      ],
+      "mean": 40.168466153862475,
+      "n_seeds": 8
+    }
+  },
+  {
+    "id": "R4",
+    "comparison": "Structural versus conventional, ordinary 120 episode modeled-link lifecycle",
+    "unit": "paired percent",
+    "source": "evidence-replication/paired-001/lifecycle.json.gz",
+    "sha256": "6fa04625aedad12a09a619ba108d4af13055695365e12c33dd47e33dff2468f7",
+    "selector": "1x-modeled-link/prefixes/120/effects/structural/conventional/percent",
+    "procedure": "python -B -m scripts.extract_claims --check",
+    "values": {
+      "bootstrap_95": [
+        45.852097012269404,
+        64.16774439328564
+      ],
+      "mean": 53.53543138420632,
+      "n_seeds": 8
+    }
+  }
+]

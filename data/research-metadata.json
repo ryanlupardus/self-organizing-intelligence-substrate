@@ -1,0 +1,28 @@
+{
+  "slug": "self-organizing-intelligence-substrate",
+  "version": "v1.0.0-research",
+  "status": "archived research; local disclosure-review candidate",
+  "description": "Twelve experiments on verified reusable computational abstractions, later replication, and lifecycle costs against matched controls.",
+  "topics": [
+    "program-synthesis",
+    "formal-verification",
+    "distributed-computing",
+    "reproducible-research",
+    "negative-results",
+    "library-learning",
+    "artifact-evaluation",
+    "benchmarking"
+  ],
+  "author": "Ryan Lupardus",
+  "affiliation": "Vajraya Labs",
+  "orcid": null,
+  "doi": null,
+  "repository_url": null,
+  "software_license": "MIT",
+  "documentation_and_data_license": "CC-BY-4.0",
+  "data_availability": "Curated ZIP pinned by data/evidence-release.json. The private deployment assessment is outside release scope.",
+  "reproduction": "Windows x64, CPython 3.14.7, no third-party runtime dependencies; see reproduction/README.md.",
+  "affiliation_url": "https://vajraya.com",
+  "author_biography": "Founder and Independent Researcher at Vajraya Labs",
+  "license_scope": "LICENSING.md"
+}
